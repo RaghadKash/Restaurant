@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667510617945",
+    "project_id": "restaurantapp-c4fac",
+    "storage_bucket": "restaurantapp-c4fac.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667510617945:android:52d93551c0a7be7586be48",
+        "android_client_info": {
+          "package_name": "com.example.untitled5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhHJ1Gtvpp9IAjcvjjmRmISUhJc8PiCIA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
